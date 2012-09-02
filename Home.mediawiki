@@ -1,4 +1,0 @@
-The official adoc-mode is yet [http://code.google.com/p/sensorflo-emacs/wiki/AsciiDoc here]
-
-I am just in the process of moving adoc-mode from SVN hosted at Google code to Git hosted on github. Also, I am slowly improving it. Until I have something stable I plan to leave the old stable version on Google code.
-
