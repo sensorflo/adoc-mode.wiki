@@ -27,4 +27,4 @@ Each of the following is optional
 * If your default face is a fixed pitch (monospace) face, but in AsciiDoc files you liked to have normal text with a variable pitch face, buffer-face-mode is for you: ++(add-hook 'adoc-mode-hook (lambda() (buffer-face-mode t)))++
 
 == Screenshot
-image::./adoc-mode.png[]
+image::images/adoc-mode.png[]
