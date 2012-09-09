@@ -1,4 +1,4 @@
-== Introduction ==
+== Introduction 
 
 http://www.methods.co.nz/asciidoc/[AsciiDoc] is a text document format for writing short documents, articles, books and UNIX man pages. AsciiDoc files can be translated to HTML and DocBook markups. 
 
@@ -9,7 +9,7 @@ The raw file (adoc-mode.el) can be found https://raw.github.com/sensorflo/adoc-m
 
 You will also need to download the library https://github.com/sensorflo/markup-faces[markup-faces].
 
-== Installation ==
+== Installation 
 
 Installation is as usual, so if you are proficient with Emacs you don't need to
 read this.
@@ -25,6 +25,25 @@ Each of the following is optional
 * Byte compile this file (adoc-mode.el) for faster startup: ++M-x byte-compile++
 * According to AsciiDoc manual, .txt is the standard file extension of AsciiDoc files. Add the following to your initialization file to open all .txt files with adoc-mode as major mode automatically: `+++(add-to-list 'auto-mode-alist (cons "\\.txt\\'" 'adoc-mode))+++`
 * If your default face is a fixed pitch (monospace) face, but in AsciiDoc files you liked to have normal text with a variable pitch face, buffer-face-mode is for you: ++(add-hook 'adoc-mode-hook (lambda() (buffer-face-mode t)))++
+
+== Features
+
+- sophisticated highlighting
+- promote / denote title
+- toggle title type between one line title and two line title
+- adjust underline length of a two line title to match title text's length
+- goto anchor defining a given id, default reading from xref at point
+- support for outline (however only with the one-line title style)
+
+
+=== Soon coming features
+
+In the next weeks I plan to implement
+
+- http://www.emacswiki.org/emacs/TempoMode[Tempo templates] so one doesn't have to remember the syntax constructs. They will be customizable, e.g. one's favorite title style will be used.
+- Denote / promote for list items
+- Outline support also for two line titles
+- Correctly highlighting backslash escapes
 
 == Screenshot
 
