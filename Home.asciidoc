@@ -40,7 +40,6 @@ Each of the following is optional
 
 In the next weeks I plan to implement
 
-- http://www.emacswiki.org/emacs/TempoMode[Tempo templates] so one doesn't have to remember the syntax constructs. They will be customizable, e.g. one's favorite title style will be used.
 - Denote / promote for list items
 - Outline support also for two line titles
 - Correctly highlighting backslash escapes
