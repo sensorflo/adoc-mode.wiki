@@ -1,4 +1,3 @@
-
 # Introduction 
 
 [AsciiDoc](http://www.methods.co.nz/asciidoc/) is a text document format for
@@ -25,22 +24,16 @@ to read this.
    specific directory to the load path, add the following to your
    initialization file (probably ~/.emacs): `(add-to-list 'load-path
    "mypath")`
-
 2. You will also need to install the library
    [markup-faces](https://github.com/sensorflo/markup-faces).
-
-4. Add either of the two following lines to your initialization file. The
+3. Add either of the two following lines to your initialization file. The
    first only loads adoc mode when necessary, the 2nd always during startup
    of Emacs.
-
    * `(autoload 'adoc-mode "adoc-mode")`
-
    * `(require 'adoc-mode)`
-
-5. Optionally byte compile adoc-mode.el for faster startup: `M-x
+4. Optionally byte compile adoc-mode.el for faster startup: `M-x
    byte-compile-file`
-
-4. To use adoc mode, call adoc-mode after you opened an AsciiDoc file: `M-x
+5. To use adoc mode, call adoc-mode after you opened an AsciiDoc file: `M-x
    adoc-mode`
 
 
@@ -62,7 +55,6 @@ Each of the following is optional
   AsciiDoc files. Add the following to your initialization file to open all
   .txt files with adoc-mode as major mode automatically: `(add-to-list
   'auto-mode-alist (cons "\\.txt\\'" 'adoc-mode))`
-
 * If your default face is a fixed pitch (monospace) face, but in AsciiDoc
   files you liked to have normal text with a variable pitch face,
   buffer-face-mode is for you: `(add-hook 'adoc-mode-hook (lambda()
@@ -72,15 +64,10 @@ Each of the following is optional
 # Features
 
 - sophisticated highlighting
-
 - promote / denote title
-
 - toggle title type between one line title and two line title
-
 - adjust underline length of a two line title to match title text's length
-
 - goto anchor defining a given id, default reading from xref at point
-
 - support for outline (however only with the one-line title style)
 
 
