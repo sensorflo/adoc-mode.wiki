@@ -29,7 +29,7 @@ to read this.
 3. Add either of the two following lines to your initialization file. The
    first only loads adoc mode when necessary, the 2nd always during startup
    of Emacs.
-   * `(autoload 'adoc-mode "adoc-mode")`
+   * `(autoload 'adoc-mode "adoc-mode" nil t)`
    * `(require 'adoc-mode)`
 4. Optionally byte compile adoc-mode.el for faster startup: `M-x
    byte-compile-file`
